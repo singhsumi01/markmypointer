@@ -74,7 +74,7 @@ screen in a second.
 
 [![Download](https://img.shields.io/badge/Download-MarkMyPointer%20for%20macOS-1559EA?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/singhsumi01/markmypointer/releases/latest)
 
-1. Download `MarkMyPointer-X.Y.Z-macOS.zip` and `SHA256SUMS` from the same release.
+1. Download `MarkMyPointer-1.0.0-macOS.zip` and `SHA256SUMS` from the [1.0.0 release](https://github.com/singhsumi01/markmypointer/releases/tag/v1.0.0), or from the latest release linked above.
 2. Check the download in Terminal, in the folder where you saved them:
    ```bash
    shasum -a 256 -c SHA256SUMS --ignore-missing
@@ -104,7 +104,7 @@ Or run the installer from a clone of this repository. It checks the checksum, re
 the app:
 
 ```bash
-./scripts/install.sh MarkMyPointer-X.Y.Z-macOS.zip
+./scripts/install.sh MarkMyPointer-1.0.0-macOS.zip
 ```
 
 Only do this for a download that passes the checksum.

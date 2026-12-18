@@ -91,5 +91,6 @@ A change with no documentation update is not finished.
    - **Download and install:** the zip, the first-open note (the app is not notarised yet), and the checksum command
      `shasum -a 256 -c SHA256SUMS`.
    - **Security:** a link to `SECURITY.md` and the private reporting route.
-7. Do not publish a release or push a tag without asking the user first, unless they have said to go ahead for this
+7. In the same release branch, update every version name in `README.md` (the install steps and the Versions example) to the new version.
+8. Do not publish a release or push a tag without asking the user first, unless they have said to go ahead for this
    specific release.
