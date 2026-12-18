@@ -1,0 +1,9 @@
+# Local-only guidance for Claude Code. Never commit or push this file.
+CLAUDE.md
+
+# Build output
+.build/
+build/
+
+# macOS
+.DS_Store

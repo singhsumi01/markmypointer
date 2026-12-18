@@ -1,0 +1,23 @@
+name: Commit policy
+
+# Fails when any commit in the repository credits an AI tool as an author, co-author or contributor,
+# or carries a "Generated with" line. Runs on every push and pull request.
+on:
+  push:
+  pull_request:
+
+jobs:
+  check-commit-messages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Reject AI credit lines
+        run: |
+          if git log --all --format=%B | grep -qiE '^co-authored-by:.*(claude|anthropic|openai|chatgpt|gemini|copilot)|generated with .*claude'; then
+            echo "A commit credits an AI tool. Rewrite the commit message and push again." >&2
+            git log --all --format='%h %s' -i --grep='co-authored-by' --grep='generated with' --extended-regexp
+            exit 1
+          fi
+          echo "Commit messages are clean."
